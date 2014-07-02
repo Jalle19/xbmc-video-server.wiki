@@ -1,2 +1,1 @@
-# Installation instructions (Synology DSM)
-
+Content

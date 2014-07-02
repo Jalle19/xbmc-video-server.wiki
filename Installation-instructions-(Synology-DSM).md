@@ -1,1 +1,16 @@
-Content
+### Prerequisites
+
+This guide assumes you have access to the Synology DSM web interface and that you have Putty or any other SSH client installed.
+
+### 1. Installing dependencies
+
+The first thing we need to is enable the web server (and PHP).
+
+* Go to Control Panel -> Web Services and enable Web Station
+* Click the Virtual Host button, then click Create. Enter "xbmc-video-server" in the "Sub-folder Name" column and your DNS name (e.g. mynas.dyndns.org) in the Hostname column, then click OK. Finally, go to PHP Settings and uncheck the Enable PHP safe_mode_exec_dir access limitation setting
+
+
+
+
+
+

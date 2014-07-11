@@ -1,3 +1,7 @@
+This page describes how to install XBMC Video Server on Windows systems. If you experience any problems, check out the FAQ at the bottom of this page before posting about it on the forums or creating an issue.
+
+#### Installing on Windows
+
 1. Download the XAMPP installer from http://sourceforge.net/projects/xampp/ and run it
 	* Uncheck all components except *Server / Apache* and *Program Languages / PHP*
 	* Follow the instructions until the installation is complete (ignore any warnings). Don't open the XAMPP control panel just yet.
@@ -30,3 +34,17 @@ git pull
 composer install
 .\src\protected\yiic migrate --interactive=0
 ```
+
+#### FAQ
+
+> _The line `;extension=php_openssl.dll` doesn't begin with a semicolon_
+
+If that's the case you can skip the step, it means the OpenSSL extension is already enabled by default.
+
+> _Using a reverse proxy is very slow_
+
+Try changing the proxy address to the IP address of your server instead of the hostname, even if you're using `localhost`. Windows will use IPv6 by default for `localhost` connections so if the thing you're trying to access is not listening on IPv6 it will take many seconds before it gives up and falls back on IPv4.
+
+> _I'm getting errors when starting Apache_
+
+Assuming you don't have a typo in any of the configuration files, this is usually because some other program on your computer is using port 80 (the default port for Apache). One such application is Skype. Try closing all other services and applications you have running and see if Apache starts, if so you can change the the port it listens on to something available.

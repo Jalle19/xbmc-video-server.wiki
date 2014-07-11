@@ -1,3 +1,5 @@
+> This guide is still work in progress!
+
 ### Prerequisites
 
 This guide assumes you have access to the Synology DSM web interface and that you have Putty or any other SSH client installed.

@@ -1,1 +1,3 @@
-This is the project wiki. It contains useful information regarding XBMC Video Server, such as [installation instructions](https://github.com/Jalle19/xbmc-video-server/wiki/Installation-instructions). Use the links in the menu to the right to navigate.
+These are the XBMC Video Server wiki pages. You can use the sidebar to the right to navigate between pages.
+
+

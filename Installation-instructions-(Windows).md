@@ -1,5 +1,7 @@
 This page describes how to install XBMC Video Server on Windows systems. If you experience any problems, check out the FAQ at the bottom of this page before posting about it on the forums or creating an issue.
 
+> Please note that the latest versions of XAMPP don't support Windows XP and Windows 2003 anymore (in fact it's PHP 5.5 that doesn't support them)
+
 #### Installing on Windows
 
 1. Download the XAMPP installer from http://sourceforge.net/projects/xampp/ and run it

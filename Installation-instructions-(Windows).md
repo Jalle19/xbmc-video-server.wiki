@@ -11,10 +11,11 @@ This page describes how to install XBMC Video Server on Windows systems. If you 
 	* Browse to `C:\xampp\php\php.exe` when the installer asks for the path to php.exe
 3. Download the msysgit installer from https://msysgit.github.io/ and run it
 	* Use the default options on all screens except at *Adjusting your PATH environment*, there you must select *Run Git from the Windows Command Prompt*.
-4. Start the XAMPP Control Panel
+4. Reboot your computer, otherwise Windows won't find the "git" command when you write it in a command prompt.
+5. Start the XAMPP Control Panel
 	* Click the *Config* button and check Apache under *Autostart of modules*, then click *Save*
 	* Start Apache by clicking the *Start* button in the middle of the window
-5. While still in the XAMPP Control Panel, click *Shell* to launch a command prompt in the XAMPP directory. Then, run the following commands, one by one:
+6. While still in the XAMPP Control Panel, click *Shell* to launch a command prompt in the XAMPP directory. Then, run the following commands, one by one:
 
 ```
 cd htdocs

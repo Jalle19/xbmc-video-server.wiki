@@ -7,15 +7,14 @@ This page describes how to install XBMC Video Server on Windows systems. If you 
 1. Download the XAMPP installer from http://sourceforge.net/projects/xampp/ and run it
 	* Uncheck all components except *Server / Apache* and *Program Languages / PHP*
 	* Follow the instructions until the installation is complete (ignore any warnings). Don't open the XAMPP control panel just yet.
-2. Open the file `C:\xampp\php\php.ini` and remove the leading semi-colon from the line reading `;extension=php_openssl.dll`. Save the file.
-3. Download the Composer installer from http://getcomposer.org/download/ and run it
+2. Download the Composer installer from http://getcomposer.org/download/ and run it
 	* Browse to `C:\xampp\php\php.exe` when the installer asks for the path to php.exe
-4. Download the msysgit installer from https://msysgit.github.io/ and run it
+3. Download the msysgit installer from https://msysgit.github.io/ and run it
 	* Use the default options on all screens except at *Adjusting your PATH environment*, there you must select *Run Git from the Windows Command Prompt*.
-5. Start the XAMPP Control Panel
+4. Start the XAMPP Control Panel
 	* Click the *Config* button and check Apache under *Autostart of modules*, then click *Save*
 	* Start Apache by clicking the *Start* button in the middle of the window
-6. While still in the XAMPP Control Panel, click *Shell* to launch a command prompt in the XAMPP directory. Then, run the following commands, one by one:
+5. While still in the XAMPP Control Panel, click *Shell* to launch a command prompt in the XAMPP directory. Then, run the following commands, one by one:
 
 ```
 cd htdocs
@@ -38,10 +37,6 @@ composer install
 ```
 
 #### FAQ
-
-> _The line `;extension=php_openssl.dll` doesn't begin with a semicolon_
-
-If that's the case you can skip the step, it means the OpenSSL extension is already enabled by default.
 
 > _Using a reverse proxy is very slow_
 

@@ -21,7 +21,7 @@ sudo a2enmod proxy_http proxy_html
 ```
 
 ### Mac OS X
-If you have MacPorts or Brew you can use your those to install mod_proxy_html and follow up with the same a2emod command as above.
+If you have MacPorts or Brew you can use your those to install mod_proxy_html and follow up with the same `a2enmod` command as above.
 If you do not have MacPorts or Brew you can do it manually.
 
 Download the mod_proxy_html from [here](http://apache.webthing.com/mod_proxy_html/mod_proxy_html.tar.bz2).   

@@ -14,8 +14,8 @@ git clone git://github.com/Jalle19/xbmc-video-server.git
 cd xbmc-video-server
 curl -sS https://getcomposer.org/installer | php
 php composer.phar install
-./src/protected/yiic createinitialdatabase
-./src/protected/yiic setpermissions
+php ./src/protected/yiic.php createinitialdatabase
+php ./src/protected/yiic.php setpermissions
 ```
 
 After running the commands above you'll have to add a few lines to Apache's default site configuration to allow `.htaccess` files to be used. Open the file `/etc/apache2/sites-available/000-default.conf` and add the following right before the last line (`</VirtualHost>`):

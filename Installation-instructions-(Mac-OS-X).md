@@ -26,5 +26,5 @@ Open a terminal and run the following commands:
 cd /Applications/XAMPP/htdocs/xbmc-video-server
 git pull
 php -d detect_unicode=Off composer.phar install
-./src/protected/yiic migrate --interactive=0
+php ./src/protected/yiic.php migrate --interactive=0
 ```

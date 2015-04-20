@@ -14,8 +14,8 @@ git clone git://github.com/Jalle19/xbmc-video-server.git
 cd xbmc-video-server
 curl -sS https://getcomposer.org/installer | php -d detect_unicode=Off
 php -d detect_unicode=Off composer.phar install
-./src/protected/yiic createinitialdatabase
-./src/protected/yiic setpermissions
+php ./src/protected/yiic.php createinitialdatabase
+php ./src/protected/yiic.php setpermissions
 ```
 
 #### Updating on Mac OS X

@@ -7,7 +7,7 @@ Run the following commands, one by one, in the exact order shown here:
 ```
 sudo su 
 apt-get install libapache2-mod-php5 php5-gd php5-cli php5-sqlite php5-json git curl
-a2enmod rewrite expires
+a2enmod rewrite expires rewrite
 service apache2 restart
 cd /var/www/html
 git clone git://github.com/Jalle19/xbmc-video-server.git

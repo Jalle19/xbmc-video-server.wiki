@@ -5,7 +5,8 @@ This page contains instructions on how to install this application on Ubuntu 14.
 Run the following commands, one by one, in the exact order shown here:
 
 ```
-sudo su 
+sudo su
+apt-get update
 apt-get install libapache2-mod-php5 php5-imagick php5-cli php5-sqlite php5-json git curl
 a2enmod rewrite expires
 service apache2 restart
@@ -36,6 +37,7 @@ Run the following commands, one by one, in the exact order shown here:
 
 ```
 sudo su 
+apt-get update
 apt-get install libapache2-mod-php5 php5-imagick php5-cli php5-sqlite php5-json php5-gd git curl
 a2enmod rewrite expires
 service apache2 restart

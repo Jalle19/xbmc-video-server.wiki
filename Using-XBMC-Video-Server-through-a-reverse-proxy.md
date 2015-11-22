@@ -10,7 +10,7 @@ This guide is only for the Apache web server. If you want to do the proxying wit
 
 ## Requirements
 
-You'll need to have proxy_http and proxy_html addons in Apache:
+You'll need to have _proxy_http_ and _proxy_html_ addons in Apache:
 
 ### Linux 
 
@@ -21,16 +21,16 @@ sudo a2enmod proxy_http proxy_html
 ```
 
 ### Mac OS X
-If you have MacPorts or Brew you can use your those to install mod_proxy_html and follow up with the same `a2enmod` command as above.
+If you have MacPorts or Brew you can use your those to install _mod_proxy_html_ and follow up with the same `a2enmod` command as above.
 If you do not have MacPorts or Brew you can do it manually.
 
-Download the mod_proxy_html from [here](http://apache.webthing.com/mod_proxy_html/mod_proxy_html.tar.bz2).   
+Download _mod_proxy_html_ from [here](http://apache.webthing.com/mod_proxy_html/mod_proxy_html.tar.bz2).   
 Unpackage then run the files then do the following commands:
 ```
 sudo apxs -ci -I /usr/include/libxml2 mod_xml2enc.c
 sudo apxs -ci -I /usr/include/libxml2 -I . mod_proxy_html.c
 ```
-Update your httpd.conf file (commonly located at */etc/apache2/*)
+Update the `httpd.conf` file (commonly located at */etc/apache2/*)
 
 ```
 LoadFile /usr/lib/libxml2.dylib

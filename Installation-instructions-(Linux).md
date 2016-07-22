@@ -1,4 +1,4 @@
-This page contains instructions on how to install this application on Ubuntu 14.04, Debian Jessie and Debian Wheezy. If you're using another version of the above or a different distribution altogether you'll eventually have to adapt them slightly. The instructions assume that your shell user is able to use the `sudo` command.
+This page contains instructions on how to install this application on Ubuntu 16.04, Ubuntu 14.04, Debian Jessie and Debian Wheezy. If you're using another version of the above or a different distribution altogether you'll eventually have to adapt them slightly. The instructions assume that your shell user is able to use the `sudo` command.
 
 #### Ubuntu 16.04
 

@@ -6,7 +6,7 @@ The goal is to run XBMC Video Server in a Docker container, started and controll
 
 ## Initial installation
 
-Make sure to execute all the following commands as the root user:
+Execute the following commands as the root user:
 
 ```bash
 git clone https://github.com/Jalle19/xbmc-video-server.git /opt/xbmc-video-server
@@ -41,7 +41,9 @@ Jul 11 14:33:45 ubuntu-docker docker[16430]: AH00558: apache2: Could not reliabl
 
 The application is now running on port 53122. Assuming for a second that your machine's IP address is 192.168.1.100 you should be able to browse to http://192.168.1.100:53122/.
 
-## Upgrading XBMC Video Server
+## Upgrading
+
+Execute the following commands as the root user:
 
 ```bash
 cd /opt/xbmc-video-server

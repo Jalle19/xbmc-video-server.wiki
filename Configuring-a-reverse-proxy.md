@@ -23,8 +23,7 @@ Let's say you have installed XBMC Video Server on one machine (http://xbmc-video
 	AllowEncodedSlashes On
 	
 	<Location /xbmc-vfs>
-		ProxyPass http://xbmc.example.com:8080/vfs
-		ProxyPassReverse http://xbmc.example.com:8080/vfs
+		ProxyPass http://xbmc.example.com:8080/vfs nocanon
 		RequestHeader set Authorization "Basic eGJtYzp4Ym1j"
 	</Location>
 ```
@@ -43,8 +42,7 @@ Replace `/xbmc-vfs` by anything you like, preferably something non-guessable (se
 AllowEncodedSlashes On
 
 <Location "/xbmc-vfs">
-    ProxyPass http://gorbachov.negge.fi:8080/vfs
-    ProxyPassReverse http://gorbachov.negge.fi:8080/vfs
+    ProxyPass http://gorbachov.negge.fi:8080/vfs nocanon
     RequestHeader set Authorization "Basic eGJtYzp4Ym1jMQ=="
 </Location>
 ```

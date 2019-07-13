@@ -13,6 +13,7 @@ git clone https://github.com/Jalle19/xbmc-video-server.git /opt/xbmc-video-serve
 cd /opt/xbmc-video-server
 docker build -f docker/Dockerfile -t jalle19/xbmc-video-server .
 systemctl enable /opt/xbmc-video-server/docker/xbmc-video-server.service
+systemctl start xbmc-video-server.service
 ```
 
 You can now check that the application is running using `systemctl status xbmc-video-server.service`. It should print something like this:
